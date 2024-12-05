@@ -1,5 +1,3 @@
-# NearRealTimeGNSSIR - Roadmap (draft)
-
 ## Q1 - Initial Development Phase
 ### Data Acquisition
 * Integrate BKG Ntrip Client (BNC) for real-time GNSS data retrieval.
